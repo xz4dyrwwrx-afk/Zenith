@@ -1,9 +1,10 @@
-// Garde l'app et les dernières données sur le téléphone. Réseau d'abord, copie locale si absent ou lent.
-const C='voute-1',F=['./','index.html','data.js','astro.js','app.js','manifest.webmanifest','icon-192.png'];
-self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(F)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==location.origin)return;
- e.respondWith((async()=>{const c=await caches.open(C),old=await c.match(e.request,{ignoreSearch:true});
-  const net=fetch(e.request).then(r=>{if(r.ok)c.put(e.request,r.clone());return r});
-  if(!old)return net;net.catch(()=>{});
-  return Promise.race([net.then(r=>r.ok?r:old).catch(()=>old),new Promise(r=>setTimeout(r,2500,old))])})())});
+// L'app est mise à jour d'un bloc, jamais un fichier à la fois
+const C='zenith-2',F=['./','index.html','data.js','astro.js','app.js','manifest.webmanifest','icon-192.png'];
+async function maj(){const c=await caches.open(C),r=await Promise.all(F.map(f=>fetch(f,{cache:'no-cache'})));if(r.every(x=>x.ok))await Promise.all(r.map((x,i)=>c.put(F[i],x)))}
+self.addEventListener('install',e=>e.waitUntil(maj().then(()=>self.skipWaiting())));
+self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin)return;
+ e.respondWith((async()=>{const c=await caches.open(C),o={ignoreSearch:true};
+  if(e.request.mode==='navigate'){const m=maj().catch(()=>{});e.waitUntil(m);await Promise.race([m,new Promise(r=>setTimeout(r,5000))])}
+  else if(u.pathname.includes('/data/')){try{const r=await fetch(e.request,{cache:'no-cache',signal:AbortSignal.timeout(6000)});if(r.ok)c.put(e.request,r.clone());return r}catch(_){return await c.match(e.request,o)||Response.error()}}
+  return await c.match(e.request,o)||fetch(e.request)})())});
