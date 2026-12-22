@@ -21,6 +21,7 @@ Ouvre l'app une fois avec internet, attends quelques secondes : elle est ensuite
 
 - Comètes : chaque jour, depuis le Minor Planet Center.
 - Étoiles : environ 5 000, depuis d3-celestial (Olaf Frohn, licence BSD-3).
+- Images : Digitized Sky Survey 2 (STScI, Palomar, UK Schmidt), couleurs et découpe par hips2fits, CDS Strasbourg. Usage non commercial seulement.
 - Orbite de l'ISS : à chaque ouverture avec internet, depuis wheretheiss.at.
 
 GitHub suspend la mise à jour quotidienne après 60 jours sans modification du dépôt. Pour la relancer : onglet **Actions > Publier Zenith > Enable workflow**.
