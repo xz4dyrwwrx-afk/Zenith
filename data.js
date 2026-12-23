@@ -190,12 +190,12 @@ NGC 7635|Nébuleuse de la Bulle|EN|Cas|2320.7|+6112|10|15|7100
 NGC 281|Nébuleuse Pacman|EN|Cas|0052.8|+5637|7.4|35|9500
 IC 1805|Nébuleuse du Cœur|EN|Cas|0232.7|+6127|6.5|150|7500
 IC 1848|Nébuleuse de l’Âme|EN|Cas|0251.2|+6026|6.5|150|7500
-IC 63|Fantôme de Cassiopée|EN|Cas|0059.5|+6049|10|10|550
+IC 63|Fantôme de Cassiopée|EN|Cas|0059|+6054|10|10|550
 NGC 457|Amas de la Chouette|OC|Cas|0119.6|+5817|6.4|13|7900
 NGC 7789|Rose de Caroline|OC|Cas|2357.4|+5643|6.7|16|7600
 NGC 869|Double Amas de Persée|OC|Per|0220|+5708|3.7|60|7500
 NGC 1499|Nébuleuse de la Californie|EN|Per|0403.3|+3625|6|145|1000
-NGC 1333||RN|Per|0329.2|+3122|5.6|6|1000
+NGC 1333||RN|Per|0329.2|+3122|5.6|12|1000
 NGC 891||G|And|0222.6|+4221|9.9|13|30000000
 IC 405|Étoile flamboyante|EN|Aur|0516.2|+3428|6|37|1500
 IC 410|Nébuleuse des Têtards|EN|Aur|0522.7|+3325|7.5|40|12000
@@ -205,11 +205,11 @@ NGC 1977|Homme qui court|RN|Ori|0535.3|-0449|7|40|1500
 NGC 2024|Nébuleuse de la Flamme|EN|Ori|0541.7|-0151|7|30|1350
 IC 434|Nébuleuse de la Tête de Cheval|DN|Ori|0541|-0228|7.3|60|1375
 Sh2-276|Boucle de Barnard|EN|Ori|0548|-0100|5|600|1400
-NGC 2174|Tête de Singe|EN|Ori|0609.4|+2040|6.8|40|6400
+NGC 2174|Tête de Singe|EN|Ori|0609.6|+2030|6.8|40|6400
 IC 443|Nébuleuse de la Méduse|SNR|Gem|0617.2|+2236|9|45|5000
 NGC 2392|Nébuleuse de l’Esquimau|PN|Gem|0729.2|+2055|9.2|.8|6500
 NGC 2237|Nébuleuse de la Rosette|EN|Mon|0632|+0503|5|80|5200
-NGC 2264|Cône et Sapin de Noël|EN|Mon|0641|+0954|3.9|40|2600
+NGC 2264|Cône et Sapin de Noël|EN|Mon|0641|+0954|3.9|60|2600
 IC 2177|Nébuleuse de la Mouette|EN|Mon|0704.5|-1027|7|120|3700
 NGC 2359|Casque de Thor|EN|CMa|0718.5|-1314|11|10|12000
 NGC 2403||G|Cam|0736.9|+6536|8.5|22|9700000
