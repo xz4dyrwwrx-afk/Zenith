@@ -1,5 +1,5 @@
 // L'app est mise à jour d'un bloc, jamais un fichier à la fois
-const C='zenith-2',F=['./','index.html','data.js','astro.js','app.js','manifest.webmanifest','icon-192.png'];
+const C='zenith-2',F=['./','index.html','data.js','astro.js','textes.js','app.js','manifest.webmanifest','icon-192.png'];
 async function maj(){const c=await caches.open(C),r=await Promise.all(F.map(f=>fetch(f,{cache:'no-cache'})));if(r.every(x=>x.ok))await Promise.all(r.map((x,i)=>c.put(F[i],x)))}
 self.addEventListener('install',e=>e.waitUntil(maj().then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C&&x!=='zenith-dessins'&&x!=='zenith-photos').map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
