@@ -2,6 +2,12 @@
 
 La version la plus récente est en haut. Les dates sont celles de la préparation de chaque mise à jour.
 
+## maj18 (30 décembre 2026)
+
+- Les nébuleuses se fondent dans le ciel : bord diffus, léger halo, plus de découpe visible.
+- Les cercles du catalogue s'effacent dès que l'illustration apparaît, et elle apparaît plus tôt en zoomant.
+- Les traits des constellations s'estompent quand on zoome sur un objet.
+
 ## maj17 (30 décembre 2026)
 
 - La constellation qu'on regarde est mise en valeur : traits plus vifs, nom en grand, nom rappelé en haut à gauche.
